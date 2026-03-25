@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/wifi/(.*)", "destination": "/wifi/index.html" },
+    { "source": "/wifi", "destination": "/wifi/index.html" },
+    { "source": "/memories", "destination": "/memories/index.html" },
+    { "source": "/ilussiontest", "destination": "/ilussiontest/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

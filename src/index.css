@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  body::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translate(0, 0) scale(1.15); }
+  10%, 30%, 50%, 70%, 90% { transform: translate(-25px, 25px) scale(1.15); }
+  20%, 40%, 60%, 80% { transform: translate(25px, -25px) scale(1.15); }
+}
+
+.animate-shake {
+  animation: shake 0.05s infinite;
+}
+
+.react-transform-wrapper {
+  width: 100% !important;
+  height: 100% !important;
+}
